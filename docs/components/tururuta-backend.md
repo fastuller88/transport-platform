@@ -1,41 +1,13 @@
 # Tururuta Backend
 
-The transport domain API, responsible for company configuration, dated departures, seat reservations and operational sales.
+The transport service for operational configuration, dated departures and segment reservations.
 
-[Source repository](https://github.com/fastuller88/tururuta-backend) · [System overview](../../README.md)
+[System overview](../../README.md) · [Repository README](https://github.com/fastuller88/tururuta-backend/blob/master/README.md)
 
-## Responsibility model
+## Detailed documentation
 
-```mermaid
-flowchart TB
-    Entry["Express routes and middleware"] --> A["Configuration controllers"]
-    Entry --> B["Departure and reservation controllers"]
-    Entry --> C["Ticket and shipment controllers"]
-    A --> Boundary["MongoDB operational documents"]
-    B --> Boundary
-    C --> Boundary
-```
-
-This groups responsibilities rather than asserting a one-to-one correspondence with source modules.
-
-## Repository README outline
-
-1. Purpose and primary users.
-2. Role in the ecosystem and links to related repositories.
-3. Main capabilities and workflows.
-4. Component architecture and technology stack.
-5. Data or API responsibilities.
-6. Configuration and isolated demo instructions, once verified.
-7. Implementation status and supporting documentation.
-
-## Detailed diagrams to develop
-
-API modules; complete MongoDB document model; reservation state transitions; planning and sale sequences.
-
-## Shared references
-
-- [Domain glossary](../domain-glossary.md)
-- [Business workflows](../business-workflows.md)
-- [Implementation status](../implementation-status.md)
-
-This is the initial component guide. Detailed contracts and implementation-specific diagrams will be maintained in the source repository as its documentation is developed.
+- [Architecture](https://github.com/fastuller88/tururuta-backend/blob/master/docs/architecture.md)
+- [Business rules](https://github.com/fastuller88/tururuta-backend/blob/master/docs/business-rules.md)
+- [MongoDB model](https://github.com/fastuller88/tururuta-backend/blob/master/docs/data-model.md)
+- [API reference](https://github.com/fastuller88/tururuta-backend/blob/master/docs/api-reference.md)
+- [Socket.IO contract](https://github.com/fastuller88/tururuta-backend/blob/master/docs/realtime.md)

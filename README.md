@@ -14,8 +14,8 @@ This repository is the documentation hub for the four application repositories. 
 
 ## Start here
 
-1. **Understand the product:** read the [Tururuta user manual](https://github.com/fastuller88/tururuta-frontend/blob/docs/domain-documentation/docs/user-manual.md), with a guide to all 15 original chapters.
-2. **See the interface:** explore the [original screen gallery](https://github.com/fastuller88/tururuta-frontend/blob/docs/domain-documentation/docs/screen-gallery.md).
+1. **Understand the product:** read the [Tururuta user manual](https://github.com/fastuller88/tururuta-frontend/blob/master/docs/user-manual.md), with a guide to all 15 original chapters.
+2. **See the interface:** explore the [original screen gallery](https://github.com/fastuller88/tururuta-frontend/blob/master/docs/screen-gallery.md).
 3. **Follow the architecture:** use the system map below, then open the component documentation.
 
 The Tururuta wordmark is reused from its original manual. This hub connects both products without introducing a separate product identity.
@@ -65,7 +65,7 @@ The booking-coordination connection expresses the controller’s declared integr
 | BuscarFly Frontend | [buscarfly-frontend](https://github.com/fastuller88/buscarfly-frontend) | [Passenger experience](docs/components/buscarfly-frontend.md) |
 | BuscarFly Backend | [buscarfly-backend](https://github.com/fastuller88/buscarfly-backend) | [Commercial coordination](docs/components/buscarfly-backend.md) |
 
-Repository access depends on each repository's visibility. The Tururuta documentation is available for review in the [frontend README](https://github.com/fastuller88/tururuta-frontend/blob/docs/domain-documentation/README.md) and [backend README](https://github.com/fastuller88/tururuta-backend/blob/docs/domain-documentation/README.md). These links point to documentation branches while the draft pull requests are reviewed.
+Follow the repository README links below for the component-level documentation. Access depends on each repository’s visibility.
 
 ## Key workflows
 
@@ -91,13 +91,17 @@ Read the [workflow diagrams](docs/business-workflows.md) for planning, reservati
 
 The source uses Vue 2, Vue Router, Vuex and Axios on the client, Node.js, Express and Mongoose on the server, MongoDB for documents, and Socket.IO for real-time communication.
 
-**Documentation status:** component documentation is available on review branches for all four repositories. This hub connects the operator and passenger journeys; application code remains unchanged.
+**Documentation scope:** all four components have repository-local guides. This hub connects the operator and passenger journeys. The baseline is static source review; runtime validation is a separate stage.
 
 ## Repository documentation
 
-| Component | README on documentation branch |
+| Component | Repository README |
 | --- | --- |
-| tururuta-frontend | [Read the component guide](https://github.com/fastuller88/tururuta-frontend/blob/docs/domain-documentation/README.md) |
-| tururuta-backend | [Read the component guide](https://github.com/fastuller88/tururuta-backend/blob/docs/domain-documentation/README.md) |
-| buscarfly-frontend | [Read the component guide](https://github.com/fastuller88/buscarfly-frontend/blob/docs/domain-documentation/README.md) |
-| buscarfly-backend | [Read the component guide](https://github.com/fastuller88/buscarfly-backend/blob/docs/domain-documentation/README.md) |
+| tururuta-frontend | [Read the component guide](https://github.com/fastuller88/tururuta-frontend/blob/master/README.md) |
+| tururuta-backend | [Read the component guide](https://github.com/fastuller88/tururuta-backend/blob/master/README.md) |
+| buscarfly-frontend | [Read the component guide](https://github.com/fastuller88/buscarfly-frontend/blob/master/README.md) |
+| buscarfly-backend | [Read the component guide](https://github.com/fastuller88/buscarfly-backend/blob/master/README.md) |
+
+## License
+
+Project-authored code and documentation are available under the [ISC License](LICENSE). Third-party dependencies and assets retain their respective licenses and notices; the project license does not relicense them.

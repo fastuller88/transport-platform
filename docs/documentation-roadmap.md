@@ -1,6 +1,6 @@
 # Documentation roadmap
 
-## Available for review
+## Component documentation
 
 | Component | Documentation |
 | --- | --- |
@@ -10,7 +10,7 @@
 | BuscarFly Backend | Architecture, nine-route API reference, commercial document model and booking request contract |
 | Transport Platform | Shared narrative, system map and cross-component journey |
 
-Component documentation is maintained in `docs/domain-documentation` branches while the draft pull requests are reviewed.
+Component documentation is maintained alongside source on `master`. This documentation hub uses `main`.
 
 ## Next documentation review
 
