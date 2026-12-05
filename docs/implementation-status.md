@@ -4,10 +4,10 @@ This page records the source revisions used to describe the ecosystem.
 
 | Component | Reviewed source revision |
 | --- | --- |
-| Tururuta Frontend | `635bca73a6f15b7252f439b9792ba2b1bb654dec` |
-| Tururuta Backend | `c293e62c8492f02bd2cd16be956b00831a02cd58` |
-| BuscarFly Frontend | `799dd932a49eaebcfebe7563385d630f19ce251e` |
-| BuscarFly Backend | `d195e11333047213e9147c86abc15eef67b8f256` |
+| Tururuta Frontend | `7031b933308096a41cd9f9a25cd6730347cbbd27` |
+| Tururuta Backend | `797aca048fe0adb4a45607ce24ea7bf8ac6b51ea` |
+| BuscarFly Frontend | `13eab4d2eda30c75e65b60efff5b85b668d244ef` |
+| BuscarFly Backend | `4f6621227b1fc662a41d99d5c551bcf6635296e7` |
 
 ## Reading conventions
 
