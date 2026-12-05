@@ -17,7 +17,7 @@ This repository is the documentation hub for the four application repositories. 
 
 ## System overview
 
-The diagram shows product responsibilities and communication channels. It is a logical architecture, not a deployment topology or a guarantee of completed checkout integration.
+The diagram shows product responsibilities and communication channels. It presents the logical architecture; implementation details are documented separately.
 
 ```mermaid
 flowchart TB
@@ -74,10 +74,8 @@ Read the [workflow diagrams](docs/business-workflows.md) for planning, reservati
 - [Implementation status](docs/implementation-status.md): historical scope and integration limitations.
 - [Documentation roadmap](docs/documentation-roadmap.md): component README and diagram work planned next.
 
-## Project background
-
-This ecosystem was developed as an individual learning and product-building project, spanning transport operations and an online distribution channel. It remained a development project rather than a production service. The documentation preserves its domain design and explains how the parts fit together.
+## Technology stack
 
 The source uses Vue 2, Vue Router, Vuex and Axios on the client, Node.js, Express and Mongoose on the server, MongoDB for documents, and Socket.IO for real-time communication.
 
-**Status:** initial documentation draft for review. This repository contains documentation only; it does not provide a runnable deployment or a production-ready payment integration.
+**Documentation status:** initial draft for review. This repository contains the ecosystem overview and supporting technical documentation.
