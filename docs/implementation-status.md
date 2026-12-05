@@ -1,6 +1,6 @@
 # Implementation status
 
-This documentation describes a historical development ecosystem. The overview diagrams communicate product boundaries and business responsibilities; they are not deployment verification.
+This document records the source revisions used for the technical documentation and the implementation details that qualify specific workflows.
 
 ## Current documentation baseline
 
@@ -11,7 +11,7 @@ This documentation describes a historical development ecosystem. The overview di
 | BuscarFly Frontend | `799dd932a49eaebcfebe7563385d630f19ce251e` |
 | BuscarFly Backend | `d195e11333047213e9147c86abc15eef67b8f256` |
 
-These revisions were not established as a compatible deployment bundle.
+Compatibility between these source revisions remains to be verified for a reproducible demo.
 
 ## Checkout boundary
 
