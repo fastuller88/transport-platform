@@ -39,7 +39,7 @@ flowchart TB
     TF -->|"HTTP: operational management"| TB["Tururuta Backend\nTransport inventory and reservations"]
     BF -->|"HTTP: search and seat selection"| TB
     BF -->|"HTTP: services, affiliates and bookings"| BB["BuscarFly Backend\nCommercial booking coordination"]
-    BB -->|"Booking confirmation"| TB
+    BB -->|"Booking coordination"| TB
 
     subgraph TransportService["Tururuta service"]
         TB
@@ -54,7 +54,7 @@ flowchart TB
 
 A room is identified by the scheduled departure (`idTour`), rather than by the physical bus alone. Clients use the selected route segment to interpret seat changes. The HTTP API persists reservations; Socket.IO distributes updates to the other clients.
 
-The booking-confirmation connection expresses the integration responsibility between the backends. See [implementation status](docs/implementation-status.md) for the historical checkout boundary.
+The booking-coordination connection expresses the controller’s declared integration responsibility. Follow the [cross-component journey](docs/passenger-journey.md) for the exact division of frontend and backend work.
 
 ## Explore the components
 
@@ -83,11 +83,21 @@ Read the [workflow diagrams](docs/business-workflows.md) for planning, reservati
 - [Business workflows](docs/business-workflows.md): sequence diagrams for the main journeys.
 - [Domain glossary](docs/domain-glossary.md): routes, segments, templates, timetables, departures and bookings.
 - [Product evolution](docs/product-evolution.md): how the operational platform connects to the public booking channel.
-- [Implementation status](docs/implementation-status.md): historical scope and integration limitations.
-- [Documentation roadmap](docs/documentation-roadmap.md): component README and diagram work planned next.
+- [Documentation baseline](docs/implementation-status.md): reviewed revisions and interpretation conventions.
+- [Documentation roadmap](docs/documentation-roadmap.md): completed component guides and remaining review work.
+- [Cross-component passenger journey](docs/passenger-journey.md): all four applications and their responsibilities.
 
 ## Technology stack
 
 The source uses Vue 2, Vue Router, Vuex and Axios on the client, Node.js, Express and Mongoose on the server, MongoDB for documents, and Socket.IO for real-time communication.
 
-**Documentation status:** initial draft for review. This repository contains the ecosystem overview and supporting technical documentation.
+**Documentation status:** component documentation is available on review branches for all four repositories. This hub connects the operator and passenger journeys; application code remains unchanged.
+
+## Repository documentation
+
+| Component | README on documentation branch |
+| --- | --- |
+| tururuta-frontend | [Read the component guide](https://github.com/fastuller88/tururuta-frontend/blob/docs/domain-documentation/README.md) |
+| tururuta-backend | [Read the component guide](https://github.com/fastuller88/tururuta-backend/blob/docs/domain-documentation/README.md) |
+| buscarfly-frontend | [Read the component guide](https://github.com/fastuller88/buscarfly-frontend/blob/docs/domain-documentation/README.md) |
+| buscarfly-backend | [Read the component guide](https://github.com/fastuller88/buscarfly-backend/blob/docs/domain-documentation/README.md) |

@@ -49,11 +49,11 @@ sequenceDiagram
     API-->>B: Current seat representation
 ```
 
-This sequence represents the historical client-driven notification flow. It deliberately does not claim that the HTTP response always follows a confirmed database write. A maintained implementation should confirm authoritative persistence before publishing changes and reconcile state after reconnecting.
+This sequence represents the client-driven notification flow. The selecting client sends the HTTP request, then broadcasts a seat change after receiving the response. Other clients interpret the message for their selected route segment.
 
 ## Coordinate a commercial booking
 
-The following sequence expresses the intended business workflow. Payment processing and end-to-end checkout are not established as complete in the reviewed version; see [implementation status](implementation-status.md).
+The following sequence expresses the commercial coordination declared by the controller and its helper functions. It is a responsibility model, not an execution trace. See the [BuscarFly booking contract](https://github.com/fastuller88/buscarfly-backend/blob/docs/domain-documentation/docs/booking-workflow.md) for the request and record definitions.
 
 ```mermaid
 sequenceDiagram
@@ -91,4 +91,4 @@ stateDiagram-v2
     Cancelled --> Available: Restore inventory when applicable
 ```
 
-Rebooking combines releasing the old allocation and confirming a new one. Exact rules for overlapping segments, cancellation, expiry and protected departures must be defined consistently across both products.
+Rebooking combines releasing the old allocation and confirming a new one. Read the component workflows for the source-specific handling of segments, cancellation and expiry.

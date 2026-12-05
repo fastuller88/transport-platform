@@ -1,28 +1,23 @@
 # Documentation roadmap
 
-## Initial hub
+## Available for review
 
-- Product narrative and four-component system overview.
-- Architecture responsibilities and communication channels.
-- Planning, seat coordination and commercial booking sequences.
-- Shared domain vocabulary and implementation-status notes.
-- Component guide outlines linked to the source repositories.
-
-## Component documentation
-
-Each source repository should receive its own README and supporting documents. The guides in this hub define that scope; they do not replace repository-local contracts.
-
-| Repository | Next documentation deliverables |
+| Component | Documentation |
 | --- | --- |
-| Tururuta Frontend | Operator journeys, planning components, reservation UI responsibilities and screenshots |
-| Tururuta Backend | API catalog, MongoDB document model, reservation rules and event contracts |
-| BuscarFly Frontend | Passenger journeys, calls to both backends, state management and screenshots |
-| BuscarFly Backend | Provider integration, commercial document model, booking contract and checkout state handling |
+| Tururuta Frontend | Original user manual, four-screen gallery, operator workflows, screen inventory and API mapping |
+| Tururuta Backend | Architecture, document model, API catalog and socket events |
+| BuscarFly Frontend | Passenger journey, dual-backend calls, client responsibilities and real-time selection |
+| BuscarFly Backend | Architecture, nine-route API reference, commercial document model and booking request contract |
+| Transport Platform | Shared narrative, system map and cross-component journey |
 
-## Publication preparation
+Component documentation is maintained in `docs/domain-documentation` branches while the draft pull requests are reviewed.
 
-Prepare example configuration, remove embedded credentials from the release material, resolve credential rotation and history treatment, and use synthetic demo data. The owner identifies the historical backups as test data; this hub does not copy those backups.
+## Next documentation review
 
-## Review conventions
+Review terminology and the business narrative with the project author. Confirm that diagrams distinguish company planning, passenger selection and commercial booking coordination. Keep repository-level details linked from the hub rather than duplicating each API contract here.
 
-Keep the public-facing documentation in English. Maintain product-level diagrams here and detailed component diagrams next to their code. Distinguish observed behavior, conceptual models and proposed changes. Update the implementation-status page when functionality is verified or repaired.
+A future isolated demonstration can add BuscarFly screenshots and runtime evidence. That work is separate from this documentation phase.
+
+## Conventions
+
+Repository prose is in English. Preserve original interface text in historical screenshots. Document actual frontend and backend responsibilities. Keep technical assessments and modernization work separate from product presentation. Application source and configuration remain unchanged during this phase.
