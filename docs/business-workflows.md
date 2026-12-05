@@ -53,7 +53,7 @@ This sequence represents the client-driven notification flow. The selecting clie
 
 ## Coordinate a commercial booking
 
-The following sequence expresses the commercial coordination declared by the controller and its helper functions. It is a responsibility model, not an execution trace. See the [BuscarFly booking contract](https://github.com/fastuller88/buscarfly-backend/blob/master/docs/booking-workflow.md) for the request and record definitions.
+The following sequence expresses the commercial coordination declared by the controller and its helper functions. It is a responsibility model, not an execution trace. See the [BuscarFly booking contract](https://github.com/fastuller88/buscarfly-backend-public/blob/master/docs/booking-workflow.md) for the request and record definitions.
 
 ```mermaid
 sequenceDiagram

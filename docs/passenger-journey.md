@@ -57,9 +57,9 @@ This sequence follows the source-defined success branches for planning and seat-
 
 ## Detailed reading
 
-- [Operator manual](https://github.com/fastuller88/tururuta-frontend/blob/master/docs/user-manual.md)
-- [Tururuta API](https://github.com/fastuller88/tururuta-backend/blob/master/docs/api-reference.md)
-- [Passenger screen guide](https://github.com/fastuller88/buscarfly-frontend/blob/master/docs/passenger-journey.md)
-- [BuscarFly booking contract](https://github.com/fastuller88/buscarfly-backend/blob/master/docs/booking-workflow.md)
+- [Operator manual](https://github.com/fastuller88/tururuta-frontend-public/blob/master/docs/user-manual.md)
+- [Tururuta API](https://github.com/fastuller88/tururuta-backend-public/blob/master/docs/api-reference.md)
+- [Passenger screen guide](https://github.com/fastuller88/buscarfly-frontend-public/blob/master/docs/passenger-journey.md)
+- [BuscarFly booking contract](https://github.com/fastuller88/buscarfly-backend-public/blob/master/docs/booking-workflow.md)
 
 Diagrams describe product responsibilities and source control flow. They do not establish that every branch has been exercised in a running environment.

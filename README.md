@@ -14,8 +14,8 @@ This repository is the documentation hub for the four application repositories. 
 
 ## Start here
 
-1. **Understand the product:** read the [Tururuta user manual](https://github.com/fastuller88/tururuta-frontend/blob/master/docs/user-manual.md), with a guide to all 15 original chapters.
-2. **See the interface:** explore the [original screen gallery](https://github.com/fastuller88/tururuta-frontend/blob/master/docs/screen-gallery.md).
+1. **Understand the product:** read the [Tururuta user manual](https://github.com/fastuller88/tururuta-frontend-public/blob/master/docs/user-manual.md), with a guide to all 15 original chapters.
+2. **See the interface:** explore the [original screen gallery](https://github.com/fastuller88/tururuta-frontend-public/blob/master/docs/screen-gallery.md).
 3. **Follow the architecture:** use the system map below, then open the component documentation.
 
 The Tururuta wordmark is reused from its original manual. This hub connects both products without introducing a separate product identity.
@@ -60,10 +60,10 @@ The booking-coordination connection expresses the controller’s declared integr
 
 | Component | Source repository | Guide |
 | --- | --- | --- |
-| Tururuta Frontend | [tururuta-frontend](https://github.com/fastuller88/tururuta-frontend) | [Operations interface](docs/components/tururuta-frontend.md) |
-| Tururuta Backend | [tururuta-backend](https://github.com/fastuller88/tururuta-backend) | [Transport domain and API](docs/components/tururuta-backend.md) |
-| BuscarFly Frontend | [buscarfly-frontend](https://github.com/fastuller88/buscarfly-frontend) | [Passenger experience](docs/components/buscarfly-frontend.md) |
-| BuscarFly Backend | [buscarfly-backend](https://github.com/fastuller88/buscarfly-backend) | [Commercial coordination](docs/components/buscarfly-backend.md) |
+| Tururuta Frontend | [tururuta-frontend](https://github.com/fastuller88/tururuta-frontend-public) | [Operations interface](docs/components/tururuta-frontend.md) |
+| Tururuta Backend | [tururuta-backend](https://github.com/fastuller88/tururuta-backend-public) | [Transport domain and API](docs/components/tururuta-backend.md) |
+| BuscarFly Frontend | [buscarfly-frontend](https://github.com/fastuller88/buscarfly-frontend-public) | [Passenger experience](docs/components/buscarfly-frontend.md) |
+| BuscarFly Backend | [buscarfly-backend](https://github.com/fastuller88/buscarfly-backend-public) | [Commercial coordination](docs/components/buscarfly-backend.md) |
 
 Follow the repository README links below for the component-level documentation. Access depends on each repository’s visibility.
 
@@ -97,10 +97,10 @@ The source uses Vue 2, Vue Router, Vuex and Axios on the client, Node.js, Expres
 
 | Component | Repository README |
 | --- | --- |
-| tururuta-frontend | [Read the component guide](https://github.com/fastuller88/tururuta-frontend/blob/master/README.md) |
-| tururuta-backend | [Read the component guide](https://github.com/fastuller88/tururuta-backend/blob/master/README.md) |
-| buscarfly-frontend | [Read the component guide](https://github.com/fastuller88/buscarfly-frontend/blob/master/README.md) |
-| buscarfly-backend | [Read the component guide](https://github.com/fastuller88/buscarfly-backend/blob/master/README.md) |
+| tururuta-frontend | [Read the component guide](https://github.com/fastuller88/tururuta-frontend-public/blob/master/README.md) |
+| tururuta-backend | [Read the component guide](https://github.com/fastuller88/tururuta-backend-public/blob/master/README.md) |
+| buscarfly-frontend | [Read the component guide](https://github.com/fastuller88/buscarfly-frontend-public/blob/master/README.md) |
+| buscarfly-backend | [Read the component guide](https://github.com/fastuller88/buscarfly-backend-public/blob/master/README.md) |
 
 ## License
 
