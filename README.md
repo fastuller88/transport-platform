@@ -1,12 +1,24 @@
-# Tururuta & BuscarFly
+<p align="center">
+  <img src="docs/assets/tururuta-logo.svg" width="300" alt="Tururuta" />
+</p>
 
-## Transportation Management and Real-Time Booking Ecosystem
+# Transport Platform
+
+**Tururuta & BuscarFly · Transportation management and real-time booking**
 
 Tururuta and BuscarFly connect the daily operation of a transport company with the passenger's online booking experience. Tururuta organizes routes, fares, vehicles and scheduled departures. BuscarFly makes that inventory discoverable and provides a public journey from trip search to seat selection and booking.
 
 The central business concept is **a seat on a segment of a scheduled departure**. Availability depends on where the passenger boards and leaves the vehicle. Socket.IO coordinates seat-selection updates between clients viewing the same departure.
 
 This repository is the documentation hub for the four application repositories. Start with the system map below, then follow the component guides for each application's responsibilities.
+
+## Start here
+
+1. **Understand the product:** read the [Tururuta user manual](https://github.com/fastuller88/tururuta-frontend/blob/docs/domain-documentation/docs/user-manual.md), with a guide to all 15 original chapters.
+2. **See the interface:** explore the [original screen gallery](https://github.com/fastuller88/tururuta-frontend/blob/docs/domain-documentation/docs/screen-gallery.md).
+3. **Follow the architecture:** use the system map below, then open the component documentation.
+
+The Tururuta wordmark is reused from its original manual. This hub connects both products without introducing a separate product identity.
 
 ## Two products, one transport workflow
 
@@ -53,7 +65,7 @@ The booking-confirmation connection expresses the integration responsibility bet
 | BuscarFly Frontend | [buscarfly-frontend](https://github.com/fastuller88/buscarfly-frontend) | [Passenger experience](docs/components/buscarfly-frontend.md) |
 | BuscarFly Backend | [buscarfly-backend](https://github.com/fastuller88/buscarfly-backend) | [Commercial coordination](docs/components/buscarfly-backend.md) |
 
-Repository access depends on each repository's visibility. Detailed component documentation will be maintained alongside its source as that documentation is developed.
+Repository access depends on each repository's visibility. The Tururuta documentation is available for review in the [frontend README](https://github.com/fastuller88/tururuta-frontend/blob/docs/domain-documentation/README.md) and [backend README](https://github.com/fastuller88/tururuta-backend/blob/docs/domain-documentation/README.md). These links point to documentation branches while the draft pull requests are reviewed.
 
 ## Key workflows
 
