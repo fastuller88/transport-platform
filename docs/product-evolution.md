@@ -16,8 +16,8 @@ BuscarFly's own backend adds a commercial layer: inventory-provider configuratio
 - Separating reusable configuration from dated operational documents.
 - Distinguishing the operator's ticket records from the public channel's booking records.
 
-## Historical scope
+## Documentation scope
 
-The author describes this as an individually developed learning and product-building project that did not go into production. This documentation does not claim operational scale, production customers, commercial transaction volume or a completed payment deployment.
+This documentation focuses on product capabilities, domain design and the integration between transport operations and the passenger booking channel.
 
 Later products can be linked here after their repositories have been reviewed. Their architecture and chronology are outside this initial documentation set.
